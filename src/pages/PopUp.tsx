@@ -154,6 +154,9 @@ export const cityHallClassicLinks: Record<string, string> = {
   "2026-11-27": "https://fotoshare.co/e/ntzWdVkc_d_2CTPaK6OLe",
   "2026-11-28": "https://fotoshare.co/e/nQtwAHCX-PgI9asxpPXru",
   "2026-11-29": "https://fotoshare.co/e/JUQqI_45beSMawrFUxnJN",
+  "2026-11-30": "https://fotoshare.co/e/tWhcDce486PQqyqQUgqQB",
+  "2026-12-01": "https://fotoshare.co/e/ee_q0TecdkQigkgptEBVk",
+  "2026-12-02": "https://fotoshare.co/e/JWuGyBJGU5_-N_1JkR0Sx",
 };
 
 export const cityHallHighAngleLinks: Record<string, string> = {
@@ -168,6 +171,9 @@ export const cityHallHighAngleLinks: Record<string, string> = {
   "2026-11-27": "https://fotoshare.co/e/emvD6eqEI6EuWt3aBvtTo",
   "2026-11-28": "https://fotoshare.co/e/03mMxhmTvswZRFiL358b1",
   "2026-11-29": "https://fotoshare.co/e/f-CzAEBsicm4it_gNHQbB",
+  "2026-11-30": "https://fotoshare.co/e/l9qBYKSfvUOB1BIRxZELF",
+  "2026-12-01": "https://fotoshare.co/e/JnUK7Ir8VgMMB-aUsZbLk",
+  "2026-12-02": "https://fotoshare.co/e/voS7a61ZiGBkMVoIBZTnq",
 };
 
 const sections: PopUpSection[] = [

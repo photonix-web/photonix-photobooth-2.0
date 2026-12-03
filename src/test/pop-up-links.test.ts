@@ -35,4 +35,13 @@ describe("City Hall Grounds pop-up photo links", () => {
     expect(cityHallHighAngleLinks["2026-11-28"]).toBe("https://fotoshare.co/e/03mMxhmTvswZRFiL358b1");
     expect(cityHallHighAngleLinks["2026-11-29"]).toBe("https://fotoshare.co/e/f-CzAEBsicm4it_gNHQbB");
   });
+
+  it("opens the November 30–December 2 albums", () => {
+    expect(cityHallClassicLinks["2026-11-30"]).toBe("https://fotoshare.co/e/tWhcDce486PQqyqQUgqQB");
+    expect(cityHallClassicLinks["2026-12-01"]).toBe("https://fotoshare.co/e/ee_q0TecdkQigkgptEBVk");
+    expect(cityHallClassicLinks["2026-12-02"]).toBe("https://fotoshare.co/e/JWuGyBJGU5_-N_1JkR0Sx");
+    expect(cityHallHighAngleLinks["2026-11-30"]).toBe("https://fotoshare.co/e/l9qBYKSfvUOB1BIRxZELF");
+    expect(cityHallHighAngleLinks["2026-12-01"]).toBe("https://fotoshare.co/e/JnUK7Ir8VgMMB-aUsZbLk");
+    expect(cityHallHighAngleLinks["2026-12-02"]).toBe("https://fotoshare.co/e/voS7a61ZiGBkMVoIBZTnq");
+  });
 });

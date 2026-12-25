@@ -174,6 +174,11 @@ export const cityHallClassicLinks: Record<string, string> = {
   "2026-12-17": "https://fotoshare.co/e/KeWUTX679UzePJedbbXg0",
   "2026-12-18": "https://fotoshare.co/e/2TLkpcL_G-ZfCYpQuhnF_",
   "2026-12-19": "https://fotoshare.co/e/l2ElU6SFUh-rI8lDqH-1m",
+  "2026-12-20": "https://fotoshare.co/e/bi_dVqplHDcOey2WaNYTt",
+  "2026-12-21": "https://fotoshare.co/e/mR0KDD4cb38nsnbxbfsnV",
+  "2026-12-22": "https://fotoshare.co/e/AIiNpIZ3aZ2yYLjiDqmye",
+  "2026-12-23": "https://fotoshare.co/e/mqQ1j06ufX3-HGQ75x--X",
+  "2026-12-24": "https://fotoshare.co/e/BC6MRigHDSM0lac7o6J07",
 };
 
 export const cityHallHighAngleLinks: Record<string, string> = {
@@ -208,6 +213,11 @@ export const cityHallHighAngleLinks: Record<string, string> = {
   "2026-12-17": "https://fotoshare.co/e/qy4RgvNyEpXNYNZQIcYlP",
   "2026-12-18": "https://fotoshare.co/e/Bg3nmRTPEeZUmU5sRlZDY",
   "2026-12-19": "https://fotoshare.co/e/239mNW8zecXV42vFhvVhz",
+  "2026-12-20": "https://fotoshare.co/e/7Ut-wPmDVP1jwMAvJyCvv",
+  "2026-12-21": "https://fotoshare.co/e/bFkagARSno0hZa2x-4nG9",
+  "2026-12-22": "https://fotoshare.co/e/8A1CQycSANjLoeojCi6fa",
+  "2026-12-23": "https://fotoshare.co/e/61zZP_uDFfMKaz3spLmyK",
+  "2026-12-24": "https://fotoshare.co/e/MR8JgpxtiolT63rqoRQcw",
 };
 
 const sections: PopUpSection[] = [

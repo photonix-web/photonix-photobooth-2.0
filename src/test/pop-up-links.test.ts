@@ -81,4 +81,17 @@ describe("City Hall Grounds pop-up photo links", () => {
     expect(cityHallHighAngleLinks["2026-12-18"]).toBe("https://fotoshare.co/e/Bg3nmRTPEeZUmU5sRlZDY");
     expect(cityHallHighAngleLinks["2026-12-19"]).toBe("https://fotoshare.co/e/239mNW8zecXV42vFhvVhz");
   });
+
+  it("opens the December 20–24 albums", () => {
+    expect(cityHallClassicLinks["2026-12-20"]).toBe("https://fotoshare.co/e/bi_dVqplHDcOey2WaNYTt");
+    expect(cityHallClassicLinks["2026-12-21"]).toBe("https://fotoshare.co/e/mR0KDD4cb38nsnbxbfsnV");
+    expect(cityHallClassicLinks["2026-12-22"]).toBe("https://fotoshare.co/e/AIiNpIZ3aZ2yYLjiDqmye");
+    expect(cityHallClassicLinks["2026-12-23"]).toBe("https://fotoshare.co/e/mqQ1j06ufX3-HGQ75x--X");
+    expect(cityHallClassicLinks["2026-12-24"]).toBe("https://fotoshare.co/e/BC6MRigHDSM0lac7o6J07");
+    expect(cityHallHighAngleLinks["2026-12-20"]).toBe("https://fotoshare.co/e/7Ut-wPmDVP1jwMAvJyCvv");
+    expect(cityHallHighAngleLinks["2026-12-21"]).toBe("https://fotoshare.co/e/bFkagARSno0hZa2x-4nG9");
+    expect(cityHallHighAngleLinks["2026-12-22"]).toBe("https://fotoshare.co/e/8A1CQycSANjLoeojCi6fa");
+    expect(cityHallHighAngleLinks["2026-12-23"]).toBe("https://fotoshare.co/e/61zZP_uDFfMKaz3spLmyK");
+    expect(cityHallHighAngleLinks["2026-12-24"]).toBe("https://fotoshare.co/e/MR8JgpxtiolT63rqoRQcw");
+  });
 });
